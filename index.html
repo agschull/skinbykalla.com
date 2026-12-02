@@ -1,87 +1,107 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>KALLA | Esthetician</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<meta name="description" content="Kalla, licensed esthetician at William Henry The Spa in Belmont, NC. Custom facials, HydraFacial, dermaplaning, head spa, lash lifts, brows, waxing and spray tans.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://skinbykalla.com/">
+<meta property="og:title" content="KALLA | Esthetician">
+<meta property="og:description" content="Licensed esthetician at William Henry The Spa, Belmont, NC. Book facials, HydraFacial, lash &amp; brow services and more.">
+<meta property="og:image" content="https://skinbykalla.com/favicon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--ink:#000;--paper:#fff;--mid:#6b6b6b;--faint:#9a9a9a;--rule:#d6d6d6;}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--ink:#000;--paper:#fff;--mid:#6b6b6b;--faint:#9a9a9a;--rule:#d6d6d6;--body:#4a4a4a;}
 html{scroll-padding-top:env(safe-area-inset-top,0px);}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;}
 .page{max-width:480px;margin:0 auto;text-align:center;}
-.hero{width:100%;height:100%;display:block;border-radius:50%;aspect-ratio:1/1;object-fit:cover;object-position:center 24%;}
-.hero-ring{width:150px;height:150px;border-radius:50%;border:1px solid var(--ink);padding:7px;margin:0 auto 26px;box-sizing:border-box;}
 .body{padding:44px 28px 40px;}
 .serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;}
-.wordmark{font-size:52px;font-weight:300;letter-spacing:12px;line-height:1;padding-left:12px;margin:0;}
+.hero{width:100%;height:100%;display:block;border-radius:50%;aspect-ratio:1/1;object-fit:cover;}
+.hero-ring{width:150px;height:150px;border-radius:50%;border:1px solid var(--ink);padding:7px;margin:0 auto 26px;box-sizing:border-box;}
+.wordmark{font-size:clamp(44px,14vw,60px);font-weight:500;letter-spacing:12px;line-height:1;padding-left:12px;margin:0;}
 .bar{width:36px;height:1px;background:var(--ink);margin:20px auto;}
-.small{font-size:11px;letter-spacing:5px;color:var(--mid);}
-.tagline{font-size:24px;font-style:italic;font-weight:300;margin-top:16px;}
-.label{margin:40px 0 16px;}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;}
-.tag{font-size:11px;letter-spacing:1.5px;padding:12px 4px;border:1px solid var(--ink);}
-.tag.wide{grid-column:1 / -1;}
-.addr{color:var(--ink);text-underline-offset:4px;}
-.hours{width:100%;border-collapse:collapse;margin:20px 0 10px;font-size:13px;}
-.hours td{padding:10px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.6;}
-.hours td:first-child{text-align:left;letter-spacing:2px;font-size:11px;padding-top:12px;}
-.hours td:last-child{text-align:right;color:#4a4a4a;}
-.note{font-size:12px;color:var(--faint);margin:0;}
-.lily-rule{display:flex;align-items:center;gap:16px;margin:44px 0 28px;color:var(--ink);}
-.lily-rule span{flex:1;height:1px;background:var(--rule);}
-.reviews{margin-top:48px;display:flex;flex-direction:column;gap:30px;}
-.reviews figure{margin:0;}
-.reviews blockquote{margin:0 auto;max-width:34ch;font-size:20px;font-style:italic;font-weight:300;line-height:1.45;}
-.reviews figcaption{margin-top:10px;font-size:10px;letter-spacing:3px;color:var(--faint);}
-.amenity{margin-top:44px;padding:32px 22px;border:1px solid var(--ink);}
-.amen-lead{font-size:26px;font-style:italic;font-weight:300;margin:12px 0 14px;}
-.amenity .pl{margin:0;}
-.loc{line-height:2;}
-.pic-rule{display:flex;align-items:center;gap:16px;margin:40px 0 32px;}
-.pic-rule span{flex:1;height:1px;background:var(--rule);}
-.pic-rule img{width:96px;flex:0 0 auto;display:block;aspect-ratio:1/1;object-fit:cover;border-radius:50%;}
-.pic-rule img.pic-b{object-position:50% 34%;}
-.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-width:250px;margin:34px auto 0;}
-.pics img{width:100%;display:block;aspect-ratio:700/443;object-fit:cover;}
-.reviews{margin:34px 0 40px;display:flex;flex-direction:column;gap:22px;}
-.reviews figure{margin:0;}
-.reviews blockquote{margin:0 auto;max-width:32ch;font-size:16px;font-style:italic;font-weight:300;line-height:1.5;}
-.reviews figcaption{margin-top:8px;font-size:9px;letter-spacing:3px;color:var(--faint);}
-.ctas{display:flex;flex-direction:column;gap:12px;margin-top:40px;}
-.cta{font-size:11px;letter-spacing:4px;padding:18px;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:1px solid var(--ink);color:var(--ink);}
+.small{font-size:11px;letter-spacing:5px;color:var(--mid);margin:0;}
+.tagline{font-size:22px;font-style:italic;font-weight:300;margin:18px 0 0;}
+.where{font-size:13px;line-height:1.7;color:var(--body);margin:10px 0 0;}
+.ctas{display:flex;flex-direction:column;gap:12px;margin-top:32px;}
+.cta{font-size:11px;letter-spacing:4px;padding:18px;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border:1px solid var(--ink);color:var(--ink);transition:background .2s,color .2s;}
 .cta.solid{background:var(--ink);color:var(--paper);}
-.cta:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
-hr{border:0;height:1px;background:var(--rule);margin:40px 0 28px;}
-.ph{font-size:22px;font-style:italic;font-weight:300;margin:0 0 18px;}
-.pl{font-size:13px;line-height:1.7;color:#4a4a4a;margin:0 0 12px;}
+.cta:hover{background:var(--ink);color:var(--paper);}
+.cta.solid:hover{background:var(--paper);color:var(--ink);}
+.cta:focus-visible,.text-link:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+hr{border:0;height:1px;background:var(--rule);margin:44px 0 32px;}
+.ph{font-size:26px;font-style:italic;font-weight:300;margin:0 0 6px;}
+.sub{font-size:12px;color:var(--faint);margin:0 0 22px;}
+.menu{list-style:none;margin:0;padding:0;text-align:left;}
+.menu li{padding:16px 0;border-bottom:1px solid var(--rule);}
+.menu li:first-child{border-top:1px solid var(--rule);}
+.menu h3{font-size:11px;font-weight:500;letter-spacing:3px;margin:0 0 6px;}
+.menu p{font-size:13px;line-height:1.6;color:var(--body);margin:0;}
+.pl{font-size:13px;line-height:1.7;color:var(--body);margin:0 0 14px;}
 .pl b{font-weight:500;color:var(--ink);letter-spacing:2px;font-size:11px;display:block;}
-.pics{margin-top:36px;}
-.pics img{width:100%;display:block;aspect-ratio:500/316;object-fit:cover;}
-.loc{font-size:11px;letter-spacing:5px;margin-top:32px;color:var(--mid);}
+.text-link{color:var(--ink);text-underline-offset:4px;}
+.foot{font-size:10px;letter-spacing:3px;color:var(--faint);margin:44px 0 0;}
+@media (max-width:380px){.body{padding:36px 18px 32px;}.wordmark{letter-spacing:8px;padding-left:8px;}.cta{letter-spacing:3px;}}
 </style></head><body><main class="page">
 <div class="body">
-<div class="hero-ring"><img class="hero" alt="Kalla logo" src="favicon.png"></div>
+
+<header>
 <h1 class="wordmark serif">KALLA</h1>
 <div class="bar"></div>
-<div class="small">ESTHETICIAN</div>
-<div class="tagline serif">Your skin. Elevated.</div>
-<div class="small label">SERVICES</div>
-<div class="grid">
-<span class="tag">CUSTOM FACIAL</span><span class="tag">HYDRAFACIAL</span>
-<span class="tag">DERMAPLANE</span><span class="tag">HEAD SPA</span>
-<span class="tag wide">KOREAN LASH LIFT | BROW LAMINATION &amp; TINT</span>
-<span class="tag">WAXING</span><span class="tag">SPRAY TAN</span>
-</div>
+<p class="small">LICENSED ESTHETICIAN</p>
+<p class="tagline serif">Skin care, made personal.</p>
+<p class="where">Inside William Henry The Spa<br>Belmont, NC</p>
+</header>
 
 <div class="ctas">
 <a class="cta solid" href="https://www.phorest.com/salon/williamhenrythespa/book/services?staffId=Jgvo5oQ7EPRCQ1KzkQEWrw">BOOK YOUR EXPERIENCE</a>
-<a class="cta" href="http://www.circadiaretailer.com/dealer/486959">SHOP CIRCADIA</a>
-<a class="cta" href="https://instagram.com/kalla.esthetician">FIND ME ON
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
 </div>
+
 <hr>
-<h2 class="ph serif">Cancellation Policy</h2>
+
+<section aria-labelledby="services">
+<h2 id="services" class="ph serif">Services</h2>
+<p class="sub">Every treatment is tailored to your skin.</p>
+<ul class="menu">
+<li><h3>CUSTOM FACIAL</h3><p>Cleanse, exfoliate, extract and treat, customized to your skin's needs that day.</p></li>
+<li><h3>HYDRAFACIAL</h3><p>Deep cleansing, extractions and hydration in one step, with no downtime.</p></li>
+<li><h3>DERMAPLANE</h3><p>Gently removes dead skin and peach fuzz for a smooth, bright finish.</p></li>
+<li><h3>HEAD SPA</h3><p>A relaxing scalp cleanse and massage to restore and unwind.</p></li>
+<li><h3>KOREAN LASH LIFT</h3><p>Lifts and curls your natural lashes for weeks.</p></li>
+<li><h3>BROW LAMINATION &amp; TINT</h3><p>Fuller, shaped, defined brows.</p></li>
+<li><h3>WAXING</h3><p>Face and body hair removal.</p></li>
+<li><h3>SPRAY TAN</h3><p>A natural-looking, sunless glow.</p></li>
+</ul>
+</section>
+
+<div class="ctas">
+<a class="cta solid" href="https://www.phorest.com/salon/williamhenrythespa/book/services?staffId=Jgvo5oQ7EPRCQ1KzkQEWrw">BOOK NOW</a>
+<a class="cta" href="https://www.circadiaretailer.com/dealer/486959">SHOP CIRCADIA</a>
+<a class="cta" href="https://instagram.com/kalla.esthetician">FIND ME ON
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-label="Instagram" role="img"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
+</div>
+
+<hr>
+
+<section aria-labelledby="visit">
+<h2 id="visit" class="ph serif">Visit</h2>
+<p class="pl"><b>WILLIAM HENRY THE SPA</b><a class="text-link" href="https://maps.google.com/?q=405+N+Central+Ave,+Belmont,+NC+28012">405 N Central Ave, Belmont, NC 28012</a></p>
+<p class="pl"><b>SPA FRONT DESK</b><a class="text-link" href="tel:+17047413200">(704) 741-3200</a></p>
+</section>
+
+<hr>
+
+<section aria-labelledby="policy">
+<h2 id="policy" class="ph serif">Cancellation Policy</h2>
 <p class="pl"><b>24 HOUR NOTICE</b>Please give at least 24 hours notice to cancel or reschedule.</p>
 <p class="pl"><b>LATE CANCELLATIONS</b>Less than 24 hours notice is charged 50% of the service, waived if you rebook within 48 hours.</p>
 <p class="pl"><b>NO SHOWS</b>Charged 100% of the scheduled service.</p>
 <p class="pl"><b>LATE ARRIVALS</b>Arriving more than 15 minutes late will require rescheduling, and the late cancellation policy will apply.</p>
-<div class="loc">INSIDE WILLIAM HENRY THE SPA<br>BELMONT, NC</div>
+</section>
+
+<p class="foot">© SKIN BY KALLA</p>
 </div></main></body></html>
